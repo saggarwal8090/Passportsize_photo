@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env*
+.v ercel
+.vercel/
+playwright-report/
+test-results/
+public/wasm/
